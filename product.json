@@ -1,0 +1,123 @@
+{
+  "name": "CaptureForge",
+  "shortName": "Capture",
+  "tagline": "Screen recorder & clips, local-first",
+  "description": "Record your screen, window, or a browser tab with optional microphone audio, then trim the timeline, mute, or change the speed and export a WebM clip (MP4 where the browser supports it). A small click-and-highlight annotation is included. Local-first: nothing is uploaded, there is no account, and there is no telemetry. Free tier records up to 2 minutes per clip with a small watermark. Pro is a one-time $39.",
+  "theme": "#7c3aed",
+  "category": "Productivity / Video",
+  "price": 39,
+  "currency": "USD",
+  "platforms": [
+    "PWA",
+    "Microsoft Store"
+  ],
+  "iconShape": "camera",
+  "free": {
+    "text": "Record up to 2 minutes per clip with a small CaptureForge watermark; basic trim, mute, and speed controls",
+    "aiLimit": "2 minutes per clip"
+  },
+  "pro": {
+    "text": "Unlimited recording length, no watermark, MP4 export (where supported), and recording presets",
+    "price": "$39 once"
+  },
+  "features": [
+    "Choose your source: full screen, an app window, or a browser tab (getDisplayMedia permission required)",
+    "Record with optional microphone audio and a click-and-highlight annotation",
+    "Timeline trimming — cut the start and end, mute, and change the speed of your clip",
+    "Export WebM (free tier: up to 2 minutes per clip, with a small watermark)",
+    "MP4 export where the browser supports it (Pro); a WebM fallback is used otherwise",
+    "Recording presets — tutorial, demo, and lesson — one click each (Pro)",
+    "Batch export of multiple saved clips (Pro)",
+    "Save recordings to local storage and reload them any time",
+    "All data stays on your device (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    {
+      "label": "Recording",
+      "value": "getDisplayMedia captures your screen, a window, or a tab; MediaRecorder produces a WebM clip, with MP4 where the browser supports it"
+    },
+    {
+      "label": "Source",
+      "value": "Full screen, an app window, or a browser tab — browser permission required; no system-level driver capture is used"
+    },
+    {
+      "label": "Payments",
+      "value": "Pro is a one-time payment through our payment provider (Paddle); the license key is verified by our license service (a Cloudflare Worker)"
+    },
+    {
+      "label": "Price",
+      "value": "$39 one-time (Pro); Free tier with up to 2 minutes per clip"
+    },
+    {
+      "label": "Privacy",
+      "value": "No servers, no accounts, no telemetry; recordings are made and edited on your device"
+    }
+  ],
+  "comparison": {
+    "title": "CaptureForge vs subscription screen recorders",
+    "headers": [
+      "CaptureForge",
+      "Subscription recorders"
+    ],
+    "rows": [
+      [
+        "$39 once",
+        "$15+/month"
+      ],
+      [
+        "2-minute free clips",
+        "Limited free length or trial"
+      ],
+      [
+        "100% on-device",
+        "Cloud account required"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "What can I record with CaptureForge?",
+      "a": "Your full screen, a specific app window, or a browser tab. The browser shows a permission prompt (getDisplayMedia); after you allow it, CaptureForge records using the MediaRecorder API and produces a WebM clip."
+    },
+    {
+      "q": "Can I record my microphone?",
+      "a": "Yes. You can add microphone audio to a recording, and you can mute the audio when trimming the timeline."
+    },
+    {
+      "q": "Where are my recordings stored?",
+      "a": "On your device in IndexedDB. Nothing is uploaded to us, and the app works offline. Exported clips are downloaded to your computer."
+    },
+    {
+      "q": "What is the free limit?",
+      "a": "The free tier records up to 2 minutes per clip and adds a small CaptureForge watermark. Trimming, mute, and speed controls are available in the free tier."
+    },
+    {
+      "q": "Can I export MP4?",
+      "a": "Where your browser supports MP4 encoding (checked with isTypeSupported), Pro can export MP4. Otherwise CaptureForge exports WebM and tells you so."
+    },
+    {
+      "q": "How much is Pro?",
+      "a": "$39 one-time, no subscription. Pro unlocks unlimited recording length, no watermark, MP4 export where supported, recording presets, and batch export."
+    }
+  ],
+  "differentiator": "One-time price + browser-native screen recording + fully on-device editing, with no subscription and no cloud account.",
+  "keywords": [
+    "screen recorder",
+    "record screen",
+    "screen recording",
+    "screen capture",
+    "video clip",
+    "tutorial recording",
+    "demo recording",
+    "webm",
+    "mp4",
+    "local",
+    "offline",
+    "privacy"
+  ],
+  "jsonldType": "SoftwareApplication",
+  "social": "CaptureForge: record & trim screen clips, built locally, $39 once.",
+  "ai": "",
+  "crossLinks": []
+}
