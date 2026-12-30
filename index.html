@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Record your screen, window, or a browser tab with optional microphone audio, then trim the timeline, mute, or change the speed and export a WebM clip (MP4 where the browser supports it). A small click-and-highlight annotation is included. Local-first: nothing is uploaded, there is no account, and there is no telemetry. Free tier records up to 2 minutes per clip with a small watermark. Pro is a one-time $39." />
+  <title>CaptureForge — Screen recorder & clips, local-first</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon-192.svg" />
+  <link rel="apple-touch-icon" href="icons/icon-192.svg" />
+  <meta name="theme-color" content="#7c3aed" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/themes.css" />
+</head>
+<body data-theme="light">
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/icon-44.svg" alt="" width="28" height="28" />
+      <div>
+        <h1>CaptureForge</h1>
+        <p class="tagline">Screen recorder & clips, local-first</p>
+      </div>
+    </div>
+    <nav id="nav"></nav>
+  </header>
+
+  <main id="module-mount"></main>
+
+  <footer>
+    <p class="muted">CaptureForge — Screen recorder & clips, local-first. All data stays on your device.</p>
+  </footer>
+
+  <script>window.PRODUCT_CONFIG = {
+  "name": "CaptureForge",
+  "modules": [
+    "db",
+    "captureforge",
+    "pro"
+  ],
+  "primaryTab": "captureforge",
+  "modulesCfg": {
+    "db": {
+      "name": "captureforge",
+      "version": 1,
+      "stores": [
+        {
+          "name": "recordings",
+          "keyPath": "id",
+          "indexes": [
+            {
+              "name": "createdAt",
+              "keyPath": "createdAt"
+            }
+          ]
+        },
+        {
+          "name": "presets",
+          "keyPath": "id"
+        }
+      ]
+    },
+    "captureforge": {
+      "freeMaxMinutes": 2
+    }
+  },
+  "vendorFsrs": false,
+  "vendorPdfjs": false,
+  "buyoutLink": "",
+  "proKey": "captureforge",
+  "proPrice": "39",
+  "about": {
+    "name": "CaptureForge",
+    "body": "<p>CaptureForge is a local-first screen recorder and light editor. You pick a source (screen, window, or tab), record with optional microphone audio, trim the timeline, and export a WebM clip (MP4 where the browser supports it). All data stays on your device. No servers, no accounts, no telemetry.</p><h3>Permissions</h3><p>Recording uses the browser getDisplayMedia API, which requires a browser permission prompt. CaptureForge does not use any system-level driver recording.</p><h3>Payments and license</h3><p>Pro is a one-time payment through our payment provider (Paddle). The license key is checked by our license verification service (a Cloudflare Worker). Your key is not stored beyond that verification.</p><h3>Limits</h3><p>The free tier records up to 2 minutes per clip with a small watermark and includes basic trim, mute, and speed controls. Pro is a one-time payment that unlocks unlimited recording length, no watermark, MP4 export where supported, recording presets, and batch export.</p>"
+  }
+};</script>
+  <script type="module" src="js/boot.js"></script>
+</body>
+</html>
