@@ -1,0 +1,43 @@
+{
+  "name": "CaptureForge",
+  "modules": [
+    "db",
+    "captureforge",
+    "pro"
+  ],
+  "primaryTab": "captureforge",
+  "modulesCfg": {
+    "db": {
+      "name": "captureforge",
+      "version": 1,
+      "stores": [
+        {
+          "name": "recordings",
+          "keyPath": "id",
+          "indexes": [
+            {
+              "name": "createdAt",
+              "keyPath": "createdAt"
+            }
+          ]
+        },
+        {
+          "name": "presets",
+          "keyPath": "id"
+        }
+      ]
+    },
+    "captureforge": {
+      "freeMaxMinutes": 2
+    }
+  },
+  "vendorFsrs": false,
+  "vendorPdfjs": false,
+  "buyoutLink": "",
+  "proKey": "captureforge",
+  "proPrice": "39",
+  "about": {
+    "name": "CaptureForge",
+    "body": "<p>CaptureForge is a local-first screen recorder and light editor. You pick a source (screen, window, or tab), record with optional microphone audio, trim the timeline, and export a WebM clip (MP4 where the browser supports it). All data stays on your device. No servers, no accounts, no telemetry.</p><h3>Permissions</h3><p>Recording uses the browser getDisplayMedia API, which requires a browser permission prompt. CaptureForge does not use any system-level driver recording.</p><h3>Payments and license</h3><p>Pro is a one-time payment through our payment provider (Paddle). The license key is checked by our license verification service (a Cloudflare Worker). Your key is not stored beyond that verification.</p><h3>Limits</h3><p>The free tier records up to 2 minutes per clip with a small watermark and includes basic trim, mute, and speed controls. Pro is a one-time payment that unlocks unlimited recording length, no watermark, MP4 export where supported, recording presets, and batch export.</p>"
+  }
+}
